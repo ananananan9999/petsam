@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tư vấn dinh dưỡng - PetSam</title>
+    <link rel="stylesheet" href="../../css/common.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Include header -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="service-detail">
+            <div class="service-hero">
+                <h1>Tư vấn dinh dưỡng</h1>
+                <p>Chế độ dinh dưỡng tối ưu cho thú cưng của bạn</p>
+            </div>
+
+            <div class="container">
+                <section class="service-intro">
+                    <h2>Dịch vụ tư vấn dinh dưỡng</h2>
+                    <p>Với đội ngũ chuyên gia dinh dưỡng giàu kinh nghiệm, chúng tôi sẽ giúp bạn xây dựng chế độ ăn phù hợp nhất cho thú cưng, đảm bảo sức khỏe và sự phát triển toàn diện.</p>
+                </section>
+
+                <section class="consultation-steps">
+                    <h2>Quy trình tư vấn</h2>
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-number">1</div>
+                            <h3>Đánh giá ban đầu</h3>
+                            <p>Thu thập thông tin về tuổi, cân nặng, tình trạng sức khỏe của thú cưng</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">2</div>
+                            <h3>Phân tích nhu cầu</h3>
+                            <p>Xác định nhu cầu dinh dưỡng cụ thể dựa trên đặc điểm của thú cưng</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">3</div>
+                            <h3>Đề xuất giải pháp</h3>
+                            <p>Xây dựng chế độ ăn và đề xuất sản phẩm phù hợp</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">4</div>
+                            <h3>Theo dõi & điều chỉnh</h3>
+                            <p>Theo dõi kết quả và điều chỉnh chế độ ăn khi cần thiết</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="experts">
+                    <h2>Đội ngũ chuyên gia</h2>
+                    <div class="experts-grid">
+                        <div class="expert-card">
+                            <img src="../../images/team/expert1.jpg" alt="Chuyên gia">
+                            <h3>TS. Nguyễn Văn A</h3>
+                            <p class="position">Chuyên gia dinh dưỡng thú y</p>
+                            <p class="experience">15 năm kinh nghiệm</p>
+                        </div>
+                        <div class="expert-card">
+                            <img src="../../images/team/expert2.jpg" alt="Chuyên gia">
+                            <h3>ThS. Trần Thị B</h3>
+                            <p class="position">Chuyên gia dinh dưỡng động vật</p>
+                            <p class="experience">10 năm kinh nghiệm</p>
+                        </div>
+                        <div class="expert-card">
+                            <img src="../../images/team/expert3.jpg" alt="Chuyên gia">
+                            <h3>BS. Lê Văn C</h3>
+                            <p class="position">Bác sĩ thú y</p>
+                            <p class="experience">8 năm kinh nghiệm</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="booking">
+                    <h2>Đặt lịch tư vấn</h2>
+                    <form id="consultationForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="petName">Tên thú cưng</label>
+                            <input type="text" id="petName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="petType">Loại thú cưng</label>
+                            <select id="petType" required>
+                                <option value="">Chọn loại thú cưng</option>
+                                <option value="dog">Chó</option>
+                                <option value="cat">Mèo</option>
+                                <option value="other">Khác</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="petAge">Tuổi thú cưng</label>
+                            <input type="number" id="petAge" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="concerns">Vấn đề cần tư vấn</label>
+                            <textarea id="concerns" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Đặt lịch ngay</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Include footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        body {
+            background-color: #E0F0FF;
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../../images/services/consultation-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .service-hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .service-hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2em;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .step-card {
+            text-align: center;
+            padding: 30px;
+            position: relative;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .experts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .expert-card {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .expert-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .expert-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .expert-card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .expert-card .position {
+            color: #3498db;
+            margin-bottom: 5px;
+        }
+
+        .expert-card .experience {
+            color: #666;
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        .submit-button {
+            background: #3498db;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .experts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-hero h1 {
+                font-size: 2em;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header and footer
+            fetch('../../components/header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+
+            fetch('../../components/footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                });
+
+            // Handle form submission
+            document.getElementById('consultationForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Cảm ơn bạn đã đặt lịch tư vấn. Chúng tôi sẽ liên hệ lại trong thời gian sớm nhất!');
+                this.reset();
+            });
+        });
+    </script>
+</body>
+</html> 

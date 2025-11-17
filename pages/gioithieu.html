@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu - PetSam</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Include header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- User Actions -->
+        <div class="user-actions">
+            <div class="user-info">
+                <span id="userEmail"></span>
+            </div>
+            <button id="logoutBtn" class="btn-logout" onclick="handleLogout()">
+                <i class="fas fa-sign-out-alt"></i>
+                Đăng xuất
+            </button>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Về PetSam</h1>
+                <p>Người bạn đồng hành đáng tin cậy của thú cưng</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h2>Câu chuyện của chúng tôi</h2>
+                        <p>PetSam được thành lập vào năm 2023 với sứ mệnh mang đến những sản phẩm chất lượng cao nhất cho thú cưng của bạn. Chúng tôi tin rằng mỗi thú cưng đều xứng đáng nhận được sự chăm sóc tốt nhất.</p>
+                        <p>Với đội ngũ chuyên gia giàu kinh nghiệm và đam mê, chúng tôi không ngừng tìm kiếm và cung cấp những sản phẩm tốt nhất từ các thương hiệu uy tín trên thế giới.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="../images/about/store-front.jpg" alt="PetSam Store">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <div class="container">
+                <h2>Giá trị cốt lõi</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <i class="fas fa-heart"></i>
+                        <h3>Tận tâm</h3>
+                        <p>Chúng tôi đặt sự quan tâm và tình yêu thương vào từng sản phẩm và dịch vụ</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-certificate"></i>
+                        <h3>Chất lượng</h3>
+                        <p>Cam kết cung cấp sản phẩm chất lượng cao từ các thương hiệu uy tín</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Tin cậy</h3>
+                        <p>Xây dựng niềm tin với khách hàng thông qua sự minh bạch và trách nhiệm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section">
+            <div class="container">
+                <h2>Dịch vụ của chúng tôi</h2>
+                <div class="services-grid">
+                    <a href="dichvu/thuc-an.html" class="service-card">
+                        <img src="../images/services/pet-food.jpg" alt="Thức ăn thú cưng">
+                        <h3>Thức ăn chất lượng cao</h3>
+                        <p>Cung cấp đa dạng các loại thức ăn từ các thương hiệu nổi tiếng</p>
+                        <div class="service-link">Xem chi tiết <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="dichvu/tu-van.html" class="service-card">
+                        <img src="../images/services/pet-care.jpg" alt="Chăm sóc thú cưng">
+                        <h3>Tư vấn dinh dưỡng</h3>
+                        <p>Đội ngũ chuyên gia giàu kinh nghiệm tư vấn chế độ dinh dưỡng phù hợp</p>
+                        <div class="service-link">Xem chi tiết <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="dichvu/giao-hang.html" class="service-card">
+                        <img src="../images/services/delivery.jpg" alt="Giao hàng">
+                        <h3>Giao hàng tận nơi</h3>
+                        <p>Dịch vụ giao hàng nhanh chóng và an toàn</p>
+                        <div class="service-link">Xem chi tiết <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <div class="container">
+                <h2>Đội ngũ của chúng tôi</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="../images/team/member1.jpg" alt="Team member">
+                        <h3>Nguyễn Văn A</h3>
+                        <p>Giám đốc điều hành</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="../images/team/member2.jpg" alt="Team member">
+                        <h3>Trần Thị B</h3>
+                        <p>Chuyên gia dinh dưỡng</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="../images/team/member3.jpg" alt="Team member">
+                        <h3>Lê Văn C</h3>
+                        <p>Quản lý cửa hàng</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Include footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        body {
+            background-color: #E0F0FF;
+        }
+
+        main {
+            background-color: #E0F0FF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            background-color: #E0F0FF;
+        }
+
+        .about-section {
+            background-color: #ffffff;
+            padding: 40px 0;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .values-section {
+            background-color: #ffffff;
+            padding: 40px 0;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .services-section {
+            background-color: #ffffff;
+            padding: 40px 0;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .team-section {
+            background-color: #ffffff;
+            padding: 40px 0;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #2c3e50;
+            margin: 15px 0;
+            font-size: 1.4em;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .service-link {
+            color: #3498db;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-card:hover .service-link {
+            color: #2980b9;
+            gap: 12px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/about/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 40px;
+        }
+
+        .hero-content h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2em;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .value-card i {
+            font-size: 2.5em;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .team-member img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .team-member h3 {
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+
+        .team-member p {
+            color: #E0F0FF;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid,
+            .values-grid,
+            .services-grid,
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                height: 300px;
+            }
+
+            .hero-content h1 {
+                font-size: 2em;
+            }
+
+            .container {
+                padding: 40px 20px;
+            }
+        }
+
+        .user-actions {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 100;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-info {
+            background: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            font-size: 0.9em;
+            color: var(--dark);
+        }
+
+        .user-info span {
+            font-weight: 500;
+        }
+
+        .btn-logout {
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-logout:hover {
+            background-color: #45b8b0;
+            transform: translateY(-2px);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-logout i {
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 768px) {
+            .user-actions {
+                top: 70px;
+                right: 10px;
+            }
+
+            .btn-logout {
+                padding: 8px 15px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check login status first
+            if (!localStorage.getItem('isLoggedIn') && !sessionStorage.getItem('isLoggedIn')) {
+                window.location.href = 'dangnhap.html';
+                return;
+            }
+
+            // Load header and footer
+            fetch('../components/header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+
+            fetch('../components/footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                });
+
+            // Display user info
+            const userEmail = localStorage.getItem('userEmail') || sessionStorage.getItem('userEmail');
+            if (userEmail) {
+                document.getElementById('userEmail').textContent = userEmail;
+            }
+
+            // Show/hide logout button
+            const logoutBtn = document.getElementById('logoutBtn');
+            if (localStorage.getItem('isLoggedIn') || sessionStorage.getItem('isLoggedIn')) {
+                logoutBtn.style.display = 'flex';
+            } else {
+                logoutBtn.style.display = 'none';
+            }
+        });
+
+        function handleLogout() {
+            // Clear both storage types
+            localStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('userEmail');
+            sessionStorage.removeItem('isLoggedIn');
+            sessionStorage.removeItem('userEmail');
+            
+            // Show success message
+            alert('Đăng xuất thành công!');
+            
+            // Redirect to login page
+            window.location.href = 'dangnhap.html';
+        }
+    </script>
+</body>
+</html> 

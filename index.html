@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetSam - Thức ăn và phụ kiện thú cưng</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Include header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Chào mừng đến với PetSam</h1>
+            <p>Người bạn đồng hành đáng tin cậy của thú cưng</p>
+            <div class="hero-buttons">
+                <a href="pages/dangnhap.html" class="btn btn-primary">Đăng nhập</a>
+                <a href="pages/dangky.html" class="btn btn-secondary">Đăng ký</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2>Sản phẩm nổi bật</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/royal-canin.jpg" alt="Royal Canin">
+                        <div class="product-overlay">
+                            <a href="pages/products/RoyalCaninKittenMilk.html" class="btn-view">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Canin Kitten</h3>
+                        <p class="price">180.000₫</p>
+                        <button class="btn-add-cart">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/reflex.jpg" alt="Reflex">
+                        <div class="product-overlay">
+                            <a href="pages/products/ReflexKittenFood.html" class="btn-view">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Reflex Plus Kitten</h3>
+                        <p class="price">165.000₫</p>
+                        <button class="btn-add-cart">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/catchy-snack.jpg" alt="Catchy Snack">
+                        <div class="product-overlay">
+                            <a href="pages/products/CatchySnack.html" class="btn-view">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Catchy Snack</h3>
+                        <p class="price">45.000₫</p>
+                        <button class="btn-add-cart">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>Danh mục sản phẩm</h2>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>Thức ăn</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-cookie"></i>
+                    <h3>Đồ ăn vặt</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-paw"></i>
+                    <h3>Phụ kiện</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Chăm sóc</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <h2>Tại sao chọn PetSam?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Giao hàng nhanh</h3>
+                    <p>Miễn phí giao hàng cho đơn từ 500.000₫</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Sản phẩm chính hãng</h3>
+                    <p>Cam kết 100% sản phẩm chính hãng</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Hỗ trợ 24/7</h3>
+                    <p>Tư vấn chuyên nghiệp mọi lúc</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Đăng ký nhận tin</h2>
+            <p>Nhận thông tin về sản phẩm mới và ưu đãi đặc biệt</p>
+            <form id="newsletter-form" onsubmit="return handleNewsletter(event)">
+                <div class="form-group">
+                    <input type="email" id="newsletter-email" placeholder="Nhập email của bạn" required>
+                    <button type="submit" class="btn-subscribe">Đăng ký</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Include footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        :root {
+            --primary: #FF914D;
+            --secondary: #4ECDC4;
+            --accent: #FF6B6B;
+            --light: #F7FFF7;
+            --dark: #2E3532;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--dark);
+            margin-bottom: 40px;
+            font-size: 2em;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            position: relative;
+            height: 200px;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+
+        .btn-view {
+            background: white;
+            color: var(--dark);
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin: 0 0 10px;
+            color: var(--dark);
+        }
+
+        .price {
+            color: var(--primary);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn-add-cart {
+            width: 100%;
+            padding: 10px;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-add-cart:hover {
+            background: #45b8b0;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .category-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--dark);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .category-card i {
+            font-size: 2.5em;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card i {
+            font-size: 2.5em;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .newsletter {
+            background: var(--light);
+            text-align: center;
+        }
+
+        .newsletter p {
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .form-group {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 10px;
+        }
+
+        .form-group input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .btn-subscribe {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-subscribe:hover {
+            background: #e67e42;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5em;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .container {
+                padding: 40px 20px;
+            }
+
+            .form-group {
+                flex-direction: column;
+            }
+
+            .btn-subscribe {
+                width: 100%;
+            }
+        }
+    </style>
+
+    <script>
+        // Load header and footer
+        document.addEventListener('DOMContentLoaded', function() {
+            fetch('components/header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+
+            fetch('components/footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                });
+
+            // Check login status and update UI
+            const isLoggedIn = localStorage.getItem('isLoggedIn') || sessionStorage.getItem('isLoggedIn');
+            if (isLoggedIn) {
+                document.querySelector('.hero-buttons').innerHTML = `
+                    <a href="pages/gioithieu.html" class="btn btn-primary">Xem giới thiệu</a>
+                    <button onclick="handleLogout()" class="btn btn-secondary">Đăng xuất</button>
+                `;
+            }
+        });
+
+        // Handle newsletter subscription
+        function handleNewsletter(event) {
+            event.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            alert(`Cảm ơn bạn đã đăng ký nhận tin! Chúng tôi sẽ gửi thông tin đến ${email}`);
+            document.getElementById('newsletter-form').reset();
+            return false;
+        }
+
+        // Handle logout
+        function handleLogout() {
+            localStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('userEmail');
+            sessionStorage.removeItem('isLoggedIn');
+            sessionStorage.removeItem('userEmail');
+            window.location.reload();
+        }
+
+        // Handle add to cart
+        document.querySelectorAll('.btn-add-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const isLoggedIn = localStorage.getItem('isLoggedIn') || sessionStorage.getItem('isLoggedIn');
+                if (!isLoggedIn) {
+                    alert('Vui lòng đăng nhập để thêm sản phẩm vào giỏ hàng');
+                    window.location.href = 'pages/dangnhap.html';
+                    return;
+                }
+                alert('Đã thêm sản phẩm vào giỏ hàng!');
+            });
+        });
+    </script>
+</body>
+</html> 

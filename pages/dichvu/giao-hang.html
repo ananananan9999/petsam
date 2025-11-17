@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao hàng tận nơi - PetSam</title>
+    <link rel="stylesheet" href="../../css/common.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- Include header -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <div class="service-detail">
+            <div class="service-hero">
+                <h1>Giao hàng tận nơi</h1>
+                <p>Nhanh chóng - An toàn - Tiện lợi</p>
+            </div>
+
+            <div class="container">
+                <section class="service-intro">
+                    <h2>Dịch vụ giao hàng của PetSam</h2>
+                    <p>Với đội ngũ giao hàng chuyên nghiệp và hệ thống vận chuyển hiện đại, PetSam cam kết mang đến dịch vụ giao hàng nhanh chóng, an toàn và tiện lợi cho khách hàng.</p>
+                </section>
+
+                <section class="delivery-features">
+                    <h2>Đặc điểm dịch vụ</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-shipping-fast"></i>
+                            <h3>Giao hàng nhanh chóng</h3>
+                            <p>Giao hàng trong vòng 2-4h trong nội thành</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>An toàn tuyệt đối</h3>
+                            <p>Đóng gói cẩn thận, bảo quản đúng tiêu chuẩn</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h3>Phủ sóng rộng khắp</h3>
+                            <p>Giao hàng toàn quốc, đến tận nhà</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-hand-holding-usd"></i>
+                            <h3>Giá cả hợp lý</h3>
+                            <p>Miễn phí giao hàng cho đơn từ 500.000đ</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="delivery-areas">
+                    <h2>Khu vực giao hàng</h2>
+                    <div class="areas-grid">
+                        <div class="area-card">
+                            <h3>Nội thành</h3>
+                            <ul>
+                                <li>Giao trong 2-4h</li>
+                                <li>Phí giao hàng: 20.000đ</li>
+                                <li>Miễn phí cho đơn > 500.000đ</li>
+                                <li>Theo dõi đơn hàng trực tuyến</li>
+                            </ul>
+                        </div>
+                        <div class="area-card">
+                            <h3>Ngoại thành</h3>
+                            <ul>
+                                <li>Giao trong 24h</li>
+                                <li>Phí giao hàng: 30.000đ</li>
+                                <li>Miễn phí cho đơn > 1.000.000đ</li>
+                                <li>Theo dõi đơn hàng trực tuyến</li>
+                            </ul>
+                        </div>
+                        <div class="area-card">
+                            <h3>Tỉnh thành khác</h3>
+                            <ul>
+                                <li>Giao trong 2-3 ngày</li>
+                                <li>Phí theo cân nặng</li>
+                                <li>Miễn phí cho đơn > 2.000.000đ</li>
+                                <li>Theo dõi đơn hàng trực tuyến</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="tracking">
+                    <h2>Tra cứu đơn hàng</h2>
+                    <div class="tracking-form">
+                        <div class="form-group">
+                            <label for="orderCode">Mã đơn hàng</label>
+                            <input type="text" id="orderCode" placeholder="Nhập mã đơn hàng của bạn">
+                        </div>
+                        <button type="button" class="track-button" onclick="trackOrder()">Tra cứu</button>
+                    </div>
+                </section>
+
+                <section class="contact-support">
+                    <h2>Hỗ trợ giao hàng</h2>
+                    <div class="support-content">
+                        <div class="support-info">
+                            <i class="fas fa-phone-alt"></i>
+                            <h3>Hotline hỗ trợ</h3>
+                            <p>1900 xxxx</p>
+                            <p>Hỗ trợ 24/7</p>
+                        </div>
+                        <div class="support-info">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email hỗ trợ</h3>
+                            <p>delivery@petsam.com</p>
+                            <p>Phản hồi trong 24h</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Include footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        body {
+            background-color: #E0F0FF;
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../../images/services/delivery-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .service-hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .service-hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2em;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .feature-card i {
+            font-size: 2.5em;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #666;
+        }
+
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .area-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .area-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .area-card h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .area-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .area-card li {
+            color: #666;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .area-card li:last-child {
+            border-bottom: none;
+        }
+
+        .tracking-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .track-button {
+            background: #3498db;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .track-button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .support-content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .support-info {
+            padding: 30px;
+        }
+
+        .support-info i {
+            font-size: 2.5em;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+
+        .support-info h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .support-info p {
+            color: #666;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .areas-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .support-content {
+                grid-template-columns: 1fr;
+            }
+
+            .service-hero h1 {
+                font-size: 2em;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header and footer
+            fetch('../../components/header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+
+            fetch('../../components/footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                });
+        });
+
+        function trackOrder() {
+            const orderCode = document.getElementById('orderCode').value;
+            if (!orderCode) {
+                alert('Vui lòng nhập mã đơn hàng');
+                return;
+            }
+            alert('Tính năng đang được phát triển. Vui lòng thử lại sau!');
+        }
+    </script>
+</body>
+</html> 

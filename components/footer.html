@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>PetSam</h3>
+                <p>Chuyên cung cấp các sản phẩm và dịch vụ chất lượng cao dành cho thú cưng. Cam kết mang đến trải nghiệm mua sắm tốt nhất cho bạn và các "boss".</p>
+                <div class="social-icons">
+                    <a href="#"><i class="icon icon-facebook"></i></a>
+                    <a href="#"><i class="icon icon-instagram"></i></a>
+                    <a href="#"><i class="icon icon-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Thông tin</h3>
+                <ul>
+                    <li><a href="vechungtoi.html">Về chúng tôi</a></li>
+                    <li><a href="chinhsachbaomat.html">Chính sách bảo mật</a></li>
+                    <li><a href="dieu-khoan.html">Điều khoản sử dụng</a></li>
+                    <li><a href="chinhsachdoitra.html">Chính sách đổi trả</a></li>
+                    <li><a href="thanhtoan-huongdan.html">Phương thức thanh toán</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Hỗ trợ khách hàng</h3>
+                <ul>
+                    <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+                    <li><a href="huongdanmuahang.html">Hướng dẫn mua hàng</a></li>
+                    <li><a href="vanchuyen.html">Phương thức vận chuyển</a></li>
+                    <li><a href="theodoidonhang.html">Theo dõi đơn hàng</a></li>
+                    <li><a href="lienhe.html">Liên hệ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Liên hệ với chúng tôi</h3>
+                <p>123 Pet Street, Quận 1, TP.HCM</p>
+                <p>Hotline: 0123-456-789</p>
+                <p>Email: info@petsam.vn</p>
+                <div class="google-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1959.6775044714493!2d106.69896904321089!3d10.775069899999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDQ2JzMwLjMiTiAxMDbCsDQyJzAwLjciRQ!5e0!3m2!1sen!2s!4v1620459732257!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 PetSam. Tất cả quyền được bảo lưu.</p>
+        </div>
+    </footer>
+    <style>
+        /* Footer */
+footer {
+    background-color: #2d7570;
+    color:white;
+    padding: 60px 5% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.footer-column h3:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 40px;
+    height: 2px;
+    background-color: var(--primary);
+}
+
+.footer-column p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: var(--primary);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary);
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 40px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+    </style>
+</body>
+</html>
